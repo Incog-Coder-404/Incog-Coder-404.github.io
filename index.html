@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h2 id="welcome-message">Welcome to my site!</h2>
+        <nav>
+            <a href="#about">About</a> | 
+            <a href="#projects">Projects</a> | 
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h1>About Me</h1>
+        <p>My name is Joseph Stephenson. I am 34 years old and I am excited to learn and create webpages.</p>
+    </section>
+
+    <section id="projects">
+        <h1>Projects</h1>
+        <p>Check out some of my work below:</p>
+        <ul>
+            // I don't have any projects and these are place holders
+            <li><a href="https://github.com/placeholder1">Project One</a></li>
+            <li><a href="https://github.com/placeholder2">Project Two</a></li> 
+            <li><a href="https://github.com/placeholder3">Project Three</a></li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Me</h1>
+        <form>
+            <p><label>Name: <input type="text" name="senderName"></label></p>
+            <p><label>Email: <input type="email" name="address"></label></p>
+            <p><label>Subject: <input type="text" name="subject"></label></p>
+            <p>
+                <label>Message:</label><br>
+                <textarea name="message"></textarea>
+            </p>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <script>
+        // 1. Prompt the user for their name
+        const userName = prompt("Please enter your name:");
+
+        // 2. Check if the user entered a name (and didn't hit cancel)
+        if (userName) {
+            // 3. Find the welcome-message element and update its text
+            document.getElementById("welcome-message").textContent = `Welcome to my site, ${userName}!`;
+        }
+    </script>
+
+</body>
+</html>
